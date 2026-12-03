@@ -1,841 +1,1349 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VETOR Consulting | Gestão e Posicionamento no Google para Academias de Lutas</title>
-  <meta name="description" content="Consultoria presencial especializada em gestão financeira, processos operacionais, tecnologia e Posicionamento no Google para academias de lutas e artes marciais em Pernambuco." />
-  <meta name="keywords" content="consultoria para academias de lutas, gestão de academia de jiu-jitsu, posicionamento no google academias, SEO local artes marciais, VETOR Consulting, Mike Eriksen" />
-  <meta name="author" content="Mike Eriksen - VETOR Consulting" />
-  <meta name="robots" content="index, follow" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Open Graph / WhatsApp Preview -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="VETOR Consulting | Gestão e Posicionamento Digital para Academias de Lutas" />
-  <meta property="og:description" content="Transforme sua academia de lutas em um negócio organizado, lucrativo e referência na sua região. Atendimento presencial mediante agendamento." />
-  <meta property="og:locale" content="pt_BR" />
+<title>Consultoria para Academias de Lutas em Pernambuco | VETOR Consulting</title>
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+<meta name="description" content="VETOR Consulting: consultoria empresarial para academias de jiu-jitsu, luta livre e artes marciais em Pernambuco. Gestão financeira, pessoas, processos, tecnologia e SEO local com Mike Eriksen.">
 
-  <!-- Dados Estruturados (Schema.org) para SEO Local -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "VETOR Consulting",
-    "founder": {
+<meta name="author" content="Mike Eriksen">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101010">
+
+<link rel="canonical" href="https://vetorconsulting.github.io/">
+<link rel="icon" type="image/png" href="logo-vetor.png">
+<link rel="apple-touch-icon" href="logo-vetor.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="VETOR Consulting">
+<meta property="og:url" content="https://vetorconsulting.github.io/">
+<meta property="og:title" content="VETOR Consulting | Gestão empresarial para academias de lutas">
+<meta property="og:description" content="Organização, estratégia, tecnologia e posicionamento digital para academias de artes marciais.">
+<meta property="og:image" content="https://vetorconsulting.github.io/logo-vetor.png">
+<meta property="og:image:alt" content="Logomarca oficial da VETOR Consulting">
+<meta name="twitter:card" content="summary">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://vetorconsulting.github.io/#empresa",
+      "name": "VETOR Consulting",
+      "url": "https://vetorconsulting.github.io/",
+      "logo": "https://vetorconsulting.github.io/logo-vetor.png",
+      "telephone": "+5581999500532",
+      "email": "vetorbjj@gmail.com",
+      "description": "Consultoria empresarial especializada em academias de lutas e artes marciais.",
+      "areaServed": {
+        "@type": "State",
+        "name": "Pernambuco"
+      },
+      "founder": {
+        "@id": "https://vetorconsulting.github.io/#consultor"
+      }
+    },
+    {
       "@type": "Person",
+      "@id": "https://vetorconsulting.github.io/#consultor",
       "name": "Mike Eriksen",
-      "jobTitle": "Consultor de Gestão e Posicionamento Digital"
+      "jobTitle": "Consultor empresarial para academias de lutas",
+      "image": "https://vetorconsulting.github.io/mike-vetor.png",
+      "worksFor": {
+        "@id": "https://vetorconsulting.github.io/#empresa"
+      },
+      "knowsAbout": [
+        "Processos Gerenciais",
+        "Gestão empresarial",
+        "Jiu-Jitsu",
+        "Luta Livre Esportiva",
+        "Tecnologia aplicada à gestão",
+        "SEO local"
+      ]
     },
-    "description": "Consultoria especializada em gestão operacional, organização financeira, tecnologia e Posicionamento no Google para academias de lutas e artes marciais.",
-    "telephone": "+55-81-99950-0532",
-    "email": "vetorbjj@gmail.com",
-    "areaServed": {
-      "@type": "State",
-      "name": "Pernambuco"
+    {
+      "@type": "Service",
+      "name": "Consultoria empresarial para academias de lutas",
+      "serviceType": "Gestão operacional, financeira, tecnologia e posicionamento digital",
+      "provider": {
+        "@id": "https://vetorconsulting.github.io/#empresa"
+      },
+      "areaServed": {
+        "@type": "State",
+        "name": "Pernambuco"
+      }
     },
-    "priceRange": "$$"
+    {
+      "@type": "WebSite",
+      "name": "VETOR Consulting",
+      "url": "https://vetorconsulting.github.io/",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://vetorconsulting.github.io/#empresa"
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+:root {
+  --black: #101010;
+  --graphite: #262626;
+  --white: #ffffff;
+  --light: #f4f4f4;
+  --gold: #c5a059;
+  --gold-dark: #826326;
+  --muted: #595959;
+  --border: #dedede;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--black);
+  background: var(--white);
+  line-height: 1.65;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+h1 {
+  font-size: clamp(2.1rem, 4vw, 3.6rem);
+}
+
+h2 {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.container {
+  width: min(1180px, 92%);
+  margin: auto;
+}
+
+section {
+  padding: 75px 0;
+}
+
+/* CABEÇALHO E LOGOMARCA ORIGINAL */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  min-height: 105px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.brand-logo {
+  display: block;
+  width: 94px;
+  height: 94px;
+  object-fit: contain;
+}
+
+.brand-description {
+  border-left: 1px solid var(--border);
+  padding-left: 18px;
+  max-width: 180px;
+  font-size: .83rem;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: .9rem;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--gold-dark);
+}
+
+.menu-button {
+  display: none;
+  background: white;
+  color: black;
+  border: 1px solid black;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 23px;
+  background: var(--gold);
+  color: var(--black);
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background .2s;
+}
+
+.btn:hover {
+  background: #dfbf7c;
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 1px solid currentColor;
+  padding: 13px 22px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-outline:hover {
+  opacity: .8;
+}
+
+/* APRESENTAÇÃO PRINCIPAL */
+
+.hero {
+  background: linear-gradient(120deg, #101010, #262626);
+  color: white;
+  padding: 65px 0 0;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.hero-copy {
+  padding-bottom: 55px;
+}
+
+.hero p {
+  color: #dddddd;
+  font-size: 1.05rem;
+}
+
+.hero-image {
+  width: 100%;
+  display: block;
+  align-self: end;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.eyebrow {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+  font-size: .75rem;
+  margin-bottom: 15px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+/* BENEFÍCIOS */
+
+.benefits {
+  background: var(--light);
+  border-bottom: 1px solid var(--border);
+  padding: 28px 0;
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.benefit {
+  border-left: 3px solid var(--gold);
+  padding-left: 15px;
+}
+
+.benefit strong {
+  display: block;
+}
+
+.benefit small {
+  color: var(--muted);
+}
+
+/* SEÇÕES */
+
+.section-heading {
+  max-width: 800px;
+  margin-bottom: 35px;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+.light {
+  background: var(--light);
+}
+
+.dark {
+  background: var(--graphite);
+  color: white;
+}
+
+.dark .section-heading p {
+  color: #dddddd;
+}
+
+.grid-2,
+.grid-3,
+.grid-4,
+.grid-5 {
+  display: grid;
+  gap: 22px;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-5 {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  border-radius: 5px;
+  padding: 28px;
+}
+
+.card p {
+  color: var(--muted);
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.card li {
+  margin-bottom: 8px;
+}
+
+.number {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--gold-dark);
+  margin-bottom: 12px;
+}
+
+/* MÉTODO VETOR */
+
+.method-card {
+  border: 1px solid #555555;
+  padding: 23px;
+  border-radius: 5px;
+}
+
+.method-letter {
+  font-size: 3.5rem;
+  font-weight: bold;
+  line-height: 1;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+.method-card p {
+  color: #dddddd;
+  font-size: .93rem;
+}
+
+.method-steps {
+  margin-top: 45px;
+}
+
+.method-steps p {
+  color: #dddddd;
+}
+
+/* PORTFÓLIO */
+
+.case-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.case-label {
+  color: var(--gold-dark);
+  font-size: .75rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.case-card .actions {
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+/* SOBRE O CONSULTOR */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.credentials {
+  background: var(--light);
+  padding: 30px;
+  border-left: 4px solid var(--gold);
+}
+
+.credentials li {
+  margin-bottom: 12px;
+}
+
+/* PERGUNTAS FREQUENTES */
+
+details {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+details p {
+  color: var(--muted);
+  margin: 15px 0 0;
+}
+
+/* CONTATO */
+
+.contact {
+  background: var(--black);
+  color: white;
+  text-align: center;
+}
+
+.contact p {
+  max-width: 750px;
+  color: #dddddd;
+  margin: 0 auto 24px;
+}
+
+/* RODAPÉ COM LOGOMARCA ORIGINAL */
+
+footer {
+  background: white;
+  color: var(--muted);
+  padding: 35px 0;
+  font-size: .85rem;
+  text-align: center;
+  border-top: 1px solid var(--border);
+}
+
+.footer-logo {
+  width: 120px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 99;
+  background: #126c39;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 20px #0003;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  padding: 12px;
+  background: white;
+  color: black;
+  z-index: 999;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1000px) {
+  .menu-button {
+    display: block;
   }
-  </script>
 
-  <style>
-    :root {
-      --bg-white: #ffffff;
-      --bg-light: #f6f6f6;
-      --bg-dark: #0f0f0f;
-      --text-main: #111111;
-      --text-muted: #555555;
-      --border-light: #e2e2e2;
-      --accent-black: #000000;
-      --whatsapp-green: #1ebe5d;
-      --whatsapp-green-hover: #179e4c;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      color: var(--text-main);
-      background-color: var(--bg-white);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    h1, h2, h3, h4 {
-      font-family: 'Montserrat', sans-serif;
-      line-height: 1.25;
-      color: var(--text-main);
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* Header / Navegação */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .nav-wrapper {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      height: 76px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .brand img {
-      height: 48px;
-      width: auto;
-      object-fit: contain;
-    }
-
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .brand-title {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: 1.15rem;
-      letter-spacing: 0.08em;
-      color: var(--accent-black);
-    }
-
-    .brand-sub {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--text-muted);
-      font-weight: 600;
-    }
-
-    nav ul {
-      display: flex;
-      list-style: none;
-      gap: 28px;
-      align-items: center;
-    }
-
-    nav a {
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--text-muted);
-      transition: color 0.2s;
-    }
-
-    nav a:hover {
-      color: var(--accent-black);
-    }
-
-    .nav-cta {
-      background: var(--accent-black);
-      color: #ffffff !important;
-      padding: 10px 18px;
-      border-radius: 4px;
-      font-weight: 600;
-      font-size: 0.85rem;
-      transition: opacity 0.2s;
-    }
-
-    .nav-cta:hover {
-      opacity: 0.85;
-    }
-
-    /* Hero Section */
-    .hero {
-      padding: 84px 0 92px;
-      border-bottom: 1px solid var(--border-light);
-      background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    .badge {
-      display: inline-block;
-      background: #f0f0f0;
-      color: var(--text-main);
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      padding: 6px 14px;
-      border-radius: 3px;
-      margin-bottom: 20px;
-      border-left: 3px solid var(--accent-black);
-    }
-
-    .hero h1 {
-      font-size: 2.55rem;
-      font-weight: 800;
-      margin-bottom: 20px;
-      letter-spacing: -0.02em;
-    }
-
-    .hero p {
-      font-size: 1.1rem;
-      color: var(--text-muted);
-      margin-bottom: 32px;
-      max-width: 620px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      align-items: center;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--accent-black);
-      color: #ffffff;
-      padding: 15px 28px;
-      border-radius: 4px;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 0.95rem;
-      transition: transform 0.2s, background 0.2s;
-    }
-
-    .btn-primary:hover {
-      background: #222222;
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      padding: 14px 24px;
-      border: 1px solid var(--accent-black);
-      border-radius: 4px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      color: var(--accent-black);
-      transition: background 0.2s, color 0.2s;
-    }
-
-    .btn-secondary:hover {
-      background: var(--accent-black);
-      color: #ffffff;
-    }
-
-    .hero-card {
-      background: #ffffff;
-      border: 1px solid var(--border-light);
-      padding: 36px;
-      border-radius: 6px;
-      text-align: center;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.04);
-    }
-
-    .hero-card img {
-      max-width: 220px;
-      width: 100%;
-      height: auto;
-      margin: 0 auto 16px;
-      display: block;
-    }
-
-    .logo-fallback {
-      border: 3px solid #000;
-      padding: 28px 20px;
-      margin: 0 auto 16px;
-      max-width: 220px;
-    }
-
-    .logo-fallback span {
-      display: block;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: 1.8rem;
-      letter-spacing: 0.1em;
-    }
-
-    .logo-fallback small {
-      display: block;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 0.9rem;
-      letter-spacing: 0.16em;
-      margin-top: 4px;
-    }
-
-    .hero-card-note {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      border-top: 1px solid var(--border-light);
-      padding-top: 16px;
-      margin-top: 12px;
-    }
-
-    /* Seções Gerais */
-    section {
-      padding: 84px 0;
-    }
-
-    .section-header {
-      max-width: 720px;
-      margin-bottom: 52px;
-    }
-
-    .section-tag {
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--text-muted);
-      margin-bottom: 10px;
-      display: block;
-    }
-
-    .section-header h2 {
-      font-size: 2rem;
-      font-weight: 800;
-      margin-bottom: 14px;
-    }
-
-    .section-header p {
-      color: var(--text-muted);
-      font-size: 1.02rem;
-    }
-
-    /* Desafios (Dores do Gestor) */
-    .bg-light {
-      background-color: var(--bg-light);
-      border-top: 1px solid var(--border-light);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .pain-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-
-    .pain-card {
-      background: #ffffff;
-      padding: 32px;
-      border: 1px solid var(--border-light);
-      border-top: 3px solid var(--accent-black);
-      border-radius: 4px;
-    }
-
-    .pain-number {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 0.85rem;
-      font-weight: 800;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-      display: block;
-    }
-
-    .pain-card h3 {
-      font-size: 1.15rem;
-      margin-bottom: 12px;
-    }
-
-    .pain-card p {
-      font-size: 0.94rem;
-      color: var(--text-muted);
-    }
-
-    /* Pilares da Consultoria */
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 28px;
-    }
-
-    .pillar-card {
-      padding: 36px;
-      border: 1px solid var(--border-light);
-      border-radius: 6px;
-      background: #ffffff;
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-
-    .pillar-card:hover {
-      border-color: var(--accent-black);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.04);
-    }
-
-    .pillar-icon {
-      width: 42px;
-      height: 42px;
-      background: var(--accent-black);
-      color: #ffffff;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: 0.95rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 4px;
-      margin-bottom: 20px;
-    }
-
-    .pillar-card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 12px;
-    }
-
-    .pillar-card p {
-      color: var(--text-muted);
-      font-size: 0.96rem;
-    }
-
-    /* Portfólio / Cases */
-    .cases-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 32px;
-    }
-
-    .case-card {
-      background: #ffffff;
-      border: 1px solid var(--border-light);
-      border-radius: 6px;
-      padding: 36px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .case-tag {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      background: #eeeeee;
-      padding: 4px 10px;
-      border-radius: 3px;
-      margin-bottom: 16px;
-      width: fit-content;
-    }
-
-    .case-card h3 {
-      font-size: 1.35rem;
-      margin-bottom: 14px;
-    }
-
-    .case-card p {
-      color: var(--text-muted);
-      font-size: 0.96rem;
-      margin-bottom: 24px;
-    }
-
-    .case-deliverables {
-      list-style: none;
-      border-top: 1px solid var(--border-light);
-      padding-top: 18px;
-      font-size: 0.88rem;
-      color: var(--text-main);
-    }
-
-    .case-deliverables li {
-      margin-bottom: 8px;
-      padding-left: 18px;
-      position: relative;
-    }
-
-    .case-deliverables li::before {
-      content: "▪";
-      position: absolute;
-      left: 0;
-      color: var(--accent-black);
-    }
-
-    /* Sobre o Consultor */
-    .about-box {
-      display: grid;
-      grid-template-columns: 1.4fr 0.6fr;
-      gap: 48px;
-      align-items: center;
-      border: 1px solid var(--border-light);
-      padding: 48px;
-      border-radius: 6px;
-      background: #ffffff;
-    }
-
-    .about-box h2 {
-      font-size: 1.9rem;
-      margin-bottom: 8px;
-    }
-
-    .about-role {
-      font-weight: 600;
-      color: var(--text-muted);
-      margin-bottom: 22px;
-      font-size: 1rem;
-    }
-
-    .about-box p {
-      color: var(--text-muted);
-      margin-bottom: 16px;
-      font-size: 0.98rem;
-    }
-
-    .credentials {
-      background: var(--bg-light);
-      padding: 28px;
-      border-radius: 4px;
-      border-left: 4px solid var(--accent-black);
-    }
-
-    .credentials h4 {
-      font-size: 0.9rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 16px;
-    }
-
-    .credentials ul {
-      list-style: none;
-    }
-
-    .credentials li {
-      font-size: 0.9rem;
-      margin-bottom: 12px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border-light);
-      font-weight: 500;
-    }
-
-    .credentials li:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-
-    /* CTA Final / Contato */
-    .cta-section {
-      background: var(--bg-dark);
-      color: #ffffff;
-      text-align: center;
-      padding: 84px 0;
-    }
-
-    .cta-section h2 {
-      color: #ffffff;
-      font-size: 2.1rem;
-      margin-bottom: 16px;
-    }
-
-    .cta-section p {
-      color: #cccccc;
-      max-width: 640px;
-      margin: 0 auto 32px;
-      font-size: 1.05rem;
-    }
-
-    .btn-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--whatsapp-green);
-      color: #ffffff;
-      padding: 16px 32px;
-      border-radius: 4px;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 1rem;
-      transition: background 0.2s;
-    }
-
-    .btn-whatsapp:hover {
-      background: var(--whatsapp-green-hover);
-    }
-
-    .contact-details {
-      margin-top: 28px;
-      font-size: 0.92rem;
-      color: #aaaaaa;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 24px;
-    }
-
-    /* Footer */
-    footer {
-      background: #080808;
-      color: #777777;
-      text-align: center;
-      padding: 28px 0;
-      font-size: 0.85rem;
-      border-top: 1px solid #1f1f1f;
-    }
-
-    /* Responsividade */
-    @media (max-width: 900px) {
-      .hero-grid,
-      .about-box {
-        grid-template-columns: 1fr;
-      }
-
-      .pain-grid,
-      .pillars-grid,
-      .cases-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero h1 {
-        font-size: 2rem;
-      }
-
-      nav ul {
-        display: none;
-      }
-    }
-  </style>
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 25px;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy {
+    padding-bottom: 0;
+  }
+
+  .hero-image {
+    max-width: 620px;
+    margin: auto;
+  }
+
+  .grid-4,
+  .grid-5,
+  .benefit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  section {
+    padding: 48px 0;
+  }
+
+  .navbar {
+    min-height: 80px;
+  }
+
+  .brand-logo {
+    width: 72px;
+    height: 72px;
+  }
+
+  .brand-description {
+    max-width: 130px;
+    font-size: .7rem;
+    padding-left: 10px;
+  }
+
+  .brand {
+    gap: 10px;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .grid-5 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 45px;
+  }
+
+  .actions a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .card {
+    padding: 23px;
+  }
+
+  footer {
+    padding-bottom: 90px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+</style>
 </head>
+
 <body>
 
-  <!-- Cabeçalho -->
-  <header>
-    <div class="container nav-wrapper">
-      <a href="#" class="brand">
-        <img src="logo-vetor.png" alt="Logo VETOR Consulting" onerror="this.style.display='none'" />
-        <div class="brand-text">
-          <span class="brand-title">VETOR CONSULTING</span>
-          <span class="brand-sub">Gestão &amp; Posicionamento para Lutas</span>
-        </div>
-      </a>
-      <nav>
+<a href="#conteudo" class="skip-link">
+  Ir para o conteúdo
+</a>
+
+<header>
+  <div class="container navbar">
+
+    <a class="brand" href="#inicio"
+      aria-label="VETOR Consulting - Página inicial">
+
+      <img
+        class="brand-logo"
+        src="logo-vetor.png"
+        alt="Logomarca oficial VETOR Consulting"
+        width="94"
+        height="94">
+
+      <span class="brand-description">
+        Inteligência em gestão para academias de lutas
+      </span>
+    </a>
+
+    <button
+      class="menu-button"
+      id="menu-button"
+      aria-controls="menu"
+      aria-expanded="false">
+      Menu
+    </button>
+
+    <nav id="menu" aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#metodo">Metodologia</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#consultor">Sobre</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+
+    <div class="hero-copy">
+
+      <span class="eyebrow gold">
+        Consultoria empresarial especializada
+      </span>
+
+      <h1>
+        Gestão empresarial para
+        <span class="gold">
+          academias de lutas e artes marciais.
+        </span>
+      </h1>
+
+      <p>
+        Organização financeira, gestão de pessoas,
+        processos, tecnologia e posicionamento digital.
+        Soluções práticas para construir uma academia
+        mais estruturada, sustentável e competitiva.
+      </p>
+
+      <p>
+        Atendimento presencial em Pernambuco,
+        mediante agendamento.
+      </p>
+
+      <div class="actions">
+
+        <a class="btn"
+          href="https://wa.me/5581999500532?text=Ol%C3%A1%2C%20Mike!%20Gostaria%20de%20conhecer%20a%20consultoria%20VETOR."
+          target="_blank" rel="noopener">
+          Agendar diagnóstico
+        </a>
+
+        <a class="btn-outline" href="#metodo">
+          Conheça a metodologia
+        </a>
+
+      </div>
+    </div>
+
+    <img
+      class="hero-image"
+      src="mike-vetor.png"
+      alt="Mike Eriksen, fundador da VETOR Consulting, com experiência prática nas artes marciais"
+      fetchpriority="high">
+
+  </div>
+</section>
+
+<div class="benefits">
+  <div class="container benefit-grid">
+
+    <div class="benefit">
+      <strong>Organização empresarial</strong>
+      <small>Mais eficiência na rotina</small>
+    </div>
+
+    <div class="benefit">
+      <strong>Controle financeiro</strong>
+      <small>Planejamento e previsibilidade</small>
+    </div>
+
+    <div class="benefit">
+      <strong>Gestão de pessoas</strong>
+      <small>Processos e responsabilidades</small>
+    </div>
+
+    <div class="benefit">
+      <strong>Visibilidade digital</strong>
+      <small>Oportunidades de crescimento</small>
+    </div>
+
+  </div>
+</div>
+
+<section id="desafios">
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">
+        Os desafios da sua academia
+      </span>
+
+      <h2>
+        Você domina o tatame.
+        Mas como está a gestão do seu negócio?
+      </h2>
+
+      <p>
+        Excelência técnica é fundamental.
+        Organização empresarial também.
+        Identificar os problemas da gestão é o
+        primeiro passo para evoluir.
+      </p>
+
+    </div>
+
+    <div class="grid-3">
+
+      <article class="card">
+        <span class="number">01</span>
+        <h3>Finanças sem controle</h3>
+        <p>
+          Contas pessoais misturadas com as da academia,
+          inadimplência e dificuldade para identificar
+          o resultado financeiro real.
+        </p>
+      </article>
+
+      <article class="card">
+        <span class="number">02</span>
+        <h3>Rotina administrativa sobrecarregada</h3>
+        <p>
+          Falta de divisão de funções, processos informais
+          e responsabilidades concentradas no professor.
+        </p>
+      </article>
+
+      <article class="card">
+        <span class="number">03</span>
+        <h3>Dificuldade para atrair e manter alunos</h3>
+        <p>
+          Pouca visibilidade no Google, atendimento
+          desorganizado e falta de acompanhamento
+          dos alunos.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="light" id="servicos">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">Soluções VETOR</span>
+
+      <h2>
+        Quatro pilares para profissionalizar sua academia
+      </h2>
+
+      <p>
+        Consultoria personalizada para academias de
+        jiu-jitsu, luta livre esportiva, judô,
+        muay thai, boxe, MMA e outras artes marciais.
+      </p>
+    </div>
+
+    <div class="grid-2">
+
+      <article class="card">
+        <span class="number">01</span>
+        <h3>Gestão operacional e de pessoas</h3>
         <ul>
-          <li><a href="#desafios">Desafios</a></li>
-          <li><a href="#solucoes">Soluções</a></li>
-          <li><a href="#portfolio">Portfólio</a></li>
-          <li><a href="#consultor">O Consultor</a></li>
-          <li><a href="https://wa.me/5581999500532?text=Ol%C3%A1%2C%20Mike!%20Gostaria%20de%20agendar%20um%20diagn%C3%B3stico%20presencial%20da%20VETOR%20Consulting%20para%20minha%20academia." target="_blank" rel="noopener" class="nav-cta">Agendar Diagnóstico</a></li>
+          <li>Organização da rotina administrativa.</li>
+          <li>Definição de funções e responsabilidades.</li>
+          <li>Padronização do atendimento.</li>
+          <li>Processos de matrícula e retenção.</li>
+          <li>Boas práticas de gestão da equipe.</li>
         </ul>
-      </nav>
+      </article>
+
+      <article class="card">
+        <span class="number">02</span>
+        <h3>Organização e gestão financeira</h3>
+        <ul>
+          <li>Estruturação do fluxo de caixa.</li>
+          <li>Controle de receitas e despesas.</li>
+          <li>Organização das mensalidades.</li>
+          <li>Análise de custos e precificação.</li>
+          <li>Separação das contas pessoais e empresariais.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="number">03</span>
+        <h3>Tecnologia e ferramentas de gestão</h3>
+        <ul>
+          <li>Seleção de sistemas para academias.</li>
+          <li>Ferramentas de controle de frequência.</li>
+          <li>Organização de cadastros.</li>
+          <li>Automação de rotinas administrativas.</li>
+          <li>Melhoria dos processos de atendimento.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="number">04</span>
+        <h3>Marketing digital e SEO local</h3>
+        <ul>
+          <li>Criação de sites institucionais.</li>
+          <li>Perfil da Empresa no Google.</li>
+          <li>Posicionamento nas buscas locais.</li>
+          <li>Gestão de reputação e avaliações.</li>
+          <li>Orientação para presença digital.</li>
+        </ul>
+      </article>
+
     </div>
-  </header>
+  </div>
+</section>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <span class="badge">Consultoria Especializada em Academias de Lutas</span>
-        <h1>Transforme sua academia em um negócio organizado, lucrativo e referência na sua região.</h1>
-        <p>Unimos a experiência prática dos tatames com metodologia de gestão empresarial para estruturar processos, organizar finanças, implantar tecnologia e destacar sua academia no Posicionamento no Google.</p>
-        <div class="hero-actions">
-          <a href="https://wa.me/5581999500532?text=Ol%C3%A1%2C%20Mike!%20Gostaria%20de%20agendar%20um%20diagn%C3%B3stico%20presencial%20da%20VETOR%20Consulting%20para%20minha%20academia." target="_blank" rel="noopener" class="btn-primary">
-            Agendar Diagnóstico Presencial
-          </a>
-          <a href="#portfolio" class="btn-secondary">Ver Cases de Sucesso</a>
-        </div>
-      </div>
+<section class="dark" id="metodo">
+  <div class="container">
 
-      <div class="hero-card">
-        <img src="logo-vetor.png" alt="VETOR Consulting" onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='block';" />
-        <div id="fallback-logo" class="logo-fallback" style="display:none;">
-          <span>VETOR</span>
-          <small>CONSULTING</small>
-        </div>
-        <p style="font-weight: 600; font-size: 0.95rem;">Gestão estratégica no escritório, excelência técnica no tatame.</p>
-        <p class="hero-card-note">Atendimento presencial exclusivo na sua academia mediante agendamento prévio.</p>
-      </div>
+    <div class="section-heading">
+      <span class="eyebrow gold">
+        Nossa abordagem de trabalho
+      </span>
+
+      <h2>Método VETOR</h2>
+
+      <p>
+        Cinco fundamentos para orientar a análise,
+        o planejamento e a evolução empresarial
+        da sua academia.
+      </p>
     </div>
-  </section>
 
-  <!-- Desafios que Resolvemos -->
-  <section id="desafios" class="bg-light">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Diagnóstico de Rotina</span>
-        <h2>Os desafios mais comuns na gestão de academias de luta</h2>
-        <p>Muitos professores dominam o ensino técnico, mas acabam sobrecarregados pela falta de processos administrativos claros.</p>
-      </div>
+    <div class="grid-5">
 
-      <div class="pain-grid">
-        <div class="pain-card">
-          <span class="pain-number">01</span>
-          <h3>Finanças misturadas e falta de previsibilidade</h3>
-          <p>Dificuldade em separar o caixa da academia das contas pessoais, controle informal de mensalidades e ausência de plano claro para reinvestimento.</p>
-        </div>
-        <div class="pain-card">
-          <span class="pain-number">02</span>
-          <h3>Invisibilidade nas buscas locais</h3>
-          <p>A academia entrega um treino de alto nível, mas quando alguém procura onde treinar no bairro, encontra o concorrente primeiro no Google.</p>
-        </div>
-        <div class="pain-card">
-          <span class="pain-number">03</span>
-          <h3>Evasão de iniciantes e rotina centralizada</h3>
-          <p>Perda de novos alunos nos primeiros meses por falta de acompanhamento estruturado e sobrecarga operacional concentrada apenas no professor principal.</p>
-        </div>
-      </div>
+      <article class="method-card">
+        <div class="method-letter">V</div>
+        <h3>Visão</h3>
+        <p>
+          Compreender a realidade do negócio,
+          seus desafios e oportunidades.
+        </p>
+      </article>
+
+      <article class="method-card">
+        <div class="method-letter">E</div>
+        <h3>Estratégia</h3>
+        <p>
+          Definir objetivos, prioridades
+          e um plano de ação personalizado.
+        </p>
+      </article>
+
+      <article class="method-card">
+        <div class="method-letter">T</div>
+        <h3>Tecnologia</h3>
+        <p>
+          Selecionar ferramentas que facilitem
+          a gestão e reduzam tarefas manuais.
+        </p>
+      </article>
+
+      <article class="method-card">
+        <div class="method-letter">O</div>
+        <h3>Organização</h3>
+        <p>
+          Estruturar finanças, pessoas,
+          responsabilidades e processos.
+        </p>
+      </article>
+
+      <article class="method-card">
+        <div class="method-letter">R</div>
+        <h3>Resultados</h3>
+        <p>
+          Acompanhar indicadores e avaliar
+          a evolução das melhorias implementadas.
+        </p>
+      </article>
+
     </div>
-  </section>
 
-  <!-- Pilares da Consultoria -->
-  <section id="solucoes">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Metodologia VETOR</span>
-        <h2>Quatro pilares para estruturar e escalar sua academia</h2>
-        <p>Atuação prática e personalizada de acordo com a realidade do seu espaço, equipe e modalidades.</p>
-      </div>
+    <div class="method-steps">
 
-      <div class="pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-icon">01</div>
-          <h3>Gestão Operacional e Rotina de Tatame</h3>
-          <p>Padronização do atendimento desde a aula experimental até a matrícula, organização de funções da equipe de instrutores e criação de rotinas administrativas que liberam o mestre para focar no ensino.</p>
-        </div>
+      <h3>Como funciona a consultoria?</h3>
 
-        <div class="pillar-card">
-          <div class="pillar-icon">02</div>
-          <h3>Organização Financeira e Controle de Contas</h3>
-          <p>Estruturação de fluxo de caixa, controle de inadimplência, revisão de planos e precificação, além da separação profissional entre as finanças pessoais do gestor e o caixa da academia.</p>
-        </div>
+      <div class="grid-4">
 
-        <div class="pillar-card">
-          <div class="pillar-icon">03</div>
-          <h3>Tecnologia e Ferramentas de Crescimento</h3>
-          <p>Diagnóstico e implantação de sistemas de gestão especializados para academias (frequência, graduações e cobrança recorrente), aliados a automações práticas para agilizar o atendimento no WhatsApp.</p>
-        </div>
-
-        <div class="pillar-card">
-          <div class="pillar-icon">04</div>
-          <h3>Posicionamento no Google e SEO Local</h3>
-          <p>Estruturação de presença digital para atrair praticantes da região: criação de site institucional, otimização completa do Posicionamento no Google, gestão estratégica de avaliações e aplicação de SEO local.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Portfólio / Cases -->
-  <section id="portfolio" class="bg-light">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Resultados na Prática</span>
-        <h2>Portfólio e Academias Atendidas</h2>
-        <p>Projetos reais de posicionamento digital, reputação local e estruturação web desenvolvidos para equipes de artes marciais.</p>
-      </div>
-
-      <div class="cases-grid">
-        <div class="case-card">
-          <div>
-            <span class="case-tag">Jiu-Jitsu</span>
-            <h3>Joab Almeida Brazilian Jiu-Jitsu</h3>
-            <p>Estruturação completa da presença digital da academia, fortalecendo a autoridade da equipe e facilitando a captação de novos alunos através das buscas orgânicas locais.</p>
-          </div>
-          <ul class="case-deliverables">
-            <li>Desenvolvimento e publicação de site institucional</li>
-            <li>Criação e configuração estratégica de Posicionamento no Google</li>
-            <li>Aplicação de técnicas de SEO local para buscas na região</li>
-            <li>Implantação de rotina de solicitação e resposta de avaliações</li>
-          </ul>
-        </div>
-
-        <div class="case-card">
-          <div>
-            <span class="case-tag">Luta Livre Esportiva</span>
-            <h3>Revolução Pernambucana de Luta Livre Esportiva</h3>
-            <p>Construção da vitrine digital da equipe para consolidar a marca no estado de Pernambuco, melhorar a visibilidade nos mecanismos de busca e atrair praticantes iniciantes e graduados.</p>
-          </div>
-          <ul class="case-deliverables">
-            <li>Desenvolvimento de plataforma web institucional</li>
-            <li>Estruturação e otimização de Posicionamento no Google</li>
-            <li>Consultoria de reputação digital e gestão de avaliações</li>
-            <li>Otimização de palavras-chave e SEO voltado à modalidade</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sobre o Consultor -->
-  <section id="consultor">
-    <div class="container">
-      <div class="about-box">
         <div>
-          <span class="section-tag">Liderança &amp; Vivência</span>
-          <h2>Mike Eriksen</h2>
-          <p class="about-role">Fundador da VETOR Consulting</p>
-          <p>A VETOR Consulting nasceu da união entre a vivência diária nos tatames e a formação acadêmica em gestão empresarial. Entendemos que uma academia de lutas possui cultura, hierarquia e dinâmicas próprias que agências tradicionais dificilmente compreendem.</p>
-          <p>Nossa atuação é direta, sem fórmulas engessadas: vamos até a sua academia mediante agendamento para diagnosticar a operação real e construir soluções aplicáveis ao seu dia a dia.</p>
+          <strong class="gold">01 — Diagnóstico</strong>
+          <p>Conhecimento da realidade da academia.</p>
         </div>
 
-        <div class="credentials">
-          <h4>Formação e Graduações</h4>
-          <ul>
-            <li>Graduação em <strong>Processos Gerenciais</strong></li>
-            <li><strong>Faixa Preta de Jiu-Jitsu</strong> (FJJPE e CBJJ)</li>
-            <li><strong>Faixa Roxa de Luta Livre Esportiva</strong> (FILLEPRO)</li>
-            <li>Especialista em <strong>SEO Local e Posicionamento no Google</strong></li>
-          </ul>
+        <div>
+          <strong class="gold">02 — Planejamento</strong>
+          <p>Definição das prioridades e melhorias.</p>
         </div>
+
+        <div>
+          <strong class="gold">03 — Implementação</strong>
+          <p>Orientação prática conforme o serviço contratado.</p>
+        </div>
+
+        <div>
+          <strong class="gold">04 — Acompanhamento</strong>
+          <p>Avaliação da evolução conforme o plano contratado.</p>
+        </div>
+
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Chamada para Ação (Contato) -->
-  <section class="cta-section">
-    <div class="container">
-      <h2>Pronto para profissionalizar a gestão da sua academia?</h2>
-      <p>Agende uma visita presencial sem compromisso. Vamos analisar a rotina administrativa e o Posicionamento no Google da sua academia e traçar um plano claro de evolução.</p>
-      <a href="https://wa.me/5581999500532?text=Ol%C3%A1%2C%20Mike!%20Vi%20o%20site%20da%20VETOR%20Consulting%20e%20gostaria%20de%20agendar%20um%20atendimento%20na%20minha%20academia." target="_blank" rel="noopener" class="btn-whatsapp">
-        Agendar pelo WhatsApp: (81) 99950-0532
+<section class="light" id="portfolio">
+  <div class="container">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">Experiência prática</span>
+
+      <h2>Portfólio de projetos em academias de lutas</h2>
+
+      <p>
+        Conheça projetos reais de presença digital,
+        reputação e posicionamento local desenvolvidos
+        para equipes de artes marciais.
+      </p>
+
+    </div>
+
+    <div class="grid-2">
+
+      <article class="card case-card">
+
+        <span class="case-label">Jiu-Jitsu</span>
+
+        <h3>
+          Academia Joab Almeida Brazilian Jiu-Jitsu
+        </h3>
+
+        <p>
+          Estruturação da presença digital da academia,
+          com foco na visibilidade nas buscas locais.
+        </p>
+
+        <ul>
+          <li>Criação do site institucional.</li>
+          <li>Configuração do Perfil da Empresa no Google.</li>
+          <li>Aplicação de técnicas de SEO local.</li>
+          <li>Orientação para solicitação e resposta de avaliações.</li>
+        </ul>
+
+        <div class="actions">
+
+          <a class="btn"
+            href="https://sites.google.com/view/joabalmeidajj"
+            target="_blank" rel="noopener">
+            Visitar site
+          </a>
+
+          <a class="btn-outline"
+            href="https://share.google/38mxutNXWTUjGw2m1"
+            target="_blank" rel="noopener">
+            Ver perfil no Google
+          </a>
+
+        </div>
+      </article>
+
+      <article class="card case-card">
+
+        <span class="case-label">
+          Luta Livre Esportiva
+        </span>
+
+        <h3>
+          Revolução Pernambucana de Luta Livre Esportiva
+        </h3>
+
+        <p>
+          Desenvolvimento da presença institucional
+          da equipe na internet, com foco em
+          visibilidade regional e reputação digital.
+        </p>
+
+        <ul>
+          <li>Desenvolvimento do site institucional.</li>
+          <li>Estruturação da presença no Google.</li>
+          <li>Orientação para gestão de avaliações.</li>
+          <li>Aplicação de estratégias de SEO local.</li>
+        </ul>
+
+        <div class="actions">
+
+          <a class="btn"
+            href="https://sites.google.com/view/revolucaopelutalivre/pagina-inicial"
+            target="_blank" rel="noopener">
+            Visitar site
+          </a>
+
+          <a class="btn-outline"
+            href="https://share.google/yBwmakftRd5eCwi1p"
+            target="_blank" rel="noopener">
+            Ver perfil no Google
+          </a>
+
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="consultor">
+  <div class="container about-grid">
+
+    <div>
+
+      <span class="eyebrow">
+        Gestão empresarial e vivência nos tatames
+      </span>
+
+      <h2>Mike Eriksen</h2>
+
+      <h3>Fundador da VETOR Consulting</h3>
+
+      <p>
+        Graduado em Processos Gerenciais, faixa preta
+        de jiu-jitsu e faixa roxa de luta livre esportiva,
+        Mike Eriksen reúne formação acadêmica em gestão
+        empresarial e experiência prática nas artes marciais.
+      </p>
+
+      <p>
+        A VETOR Consulting nasceu para ajudar professores
+        e proprietários de academias a desenvolver uma
+        visão empresarial, respeitando a cultura,
+        a identidade e a realidade de cada equipe.
+      </p>
+
+      <p>
+        A proposta vai além do marketing digital:
+        organizar o negócio, melhorar processos,
+        identificar oportunidades e orientar decisões
+        para um crescimento sustentável.
+      </p>
+
+      <strong>
+        Você entende de luta. A VETOR ajuda você
+        a estruturar seu negócio.
+      </strong>
+
+    </div>
+
+    <div class="credentials">
+
+      <h3>Formação e experiência</h3>
+
+      <ul>
+        <li>Graduação em Processos Gerenciais.</li>
+        <li>Faixa preta de Jiu-Jitsu — FJJPE e CBJJ.</li>
+        <li>Faixa roxa de Luta Livre Esportiva — FILLEPRO.</li>
+        <li>Experiência em presença digital e SEO local.</li>
+        <li>Projetos digitais para academias de artes marciais.</li>
+      </ul>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="light" id="faq">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>Entenda como funciona a consultoria</h2>
+    </div>
+
+    <details>
+      <summary>
+        O que faz uma consultoria para academias de lutas?
+      </summary>
+      <p>
+        Analisa a gestão da academia e propõe melhorias
+        na organização financeira, processos, pessoas,
+        tecnologia, atendimento e presença digital.
+      </p>
+    </details>
+
+    <details>
+      <summary>
+        A consultoria atende apenas academias de jiu-jitsu?
+      </summary>
+      <p>
+        Não. A proposta atende academias de diferentes
+        modalidades de luta e artes marciais,
+        respeitando as particularidades de cada negócio.
+      </p>
+    </details>
+
+    <details>
+      <summary>
+        Como funciona o atendimento presencial?
+      </summary>
+      <p>
+        O atendimento acontece na própria academia,
+        mediante agendamento e confirmação de disponibilidade.
+      </p>
+    </details>
+
+    <details>
+      <summary>Quais cidades são atendidas?</summary>
+      <p>
+        A VETOR tem foco em Pernambuco, incluindo Recife,
+        Jaboatão dos Guararapes e Região Metropolitana.
+        Outras localidades podem ser avaliadas mediante contato.
+      </p>
+    </details>
+
+    <details>
+      <summary>
+        É possível contratar apenas o posicionamento digital?
+      </summary>
+      <p>
+        O escopo pode ser definido conforme as necessidades
+        da academia, incluindo projetos específicos
+        de presença digital e SEO local.
+      </p>
+    </details>
+
+    <details>
+      <summary>
+        Como melhorar a presença da academia no Google?
+      </summary>
+      <p>
+        A estratégia pode incluir site institucional,
+        informações atualizadas no Perfil da Empresa no Google,
+        conteúdo relevante e avaliações autênticas.
+        Não há garantia de posição específica nas buscas.
+      </p>
+    </details>
+
+    <details>
+      <summary>Quanto custa a consultoria?</summary>
+      <p>
+        O investimento depende das necessidades da academia
+        e do escopo contratado. Entre em contato para
+        conhecer as possibilidades de atendimento.
+      </p>
+    </details>
+
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="container">
+
+    <span class="eyebrow gold">
+      O próximo passo da sua academia
+    </span>
+
+    <h2>Vamos evoluir a gestão do seu negócio?</h2>
+
+    <p>
+      Entre em contato para conversar sobre os desafios
+      da sua academia e conhecer as soluções da
+      VETOR Consulting.
+    </p>
+
+    <a class="btn"
+      href="https://wa.me/5581999500532?text=Ol%C3%A1%2C%20Mike!%20Vi%20o%20site%20da%20VETOR%20e%20gostaria%20de%20agendar%20um%20atendimento."
+      target="_blank" rel="noopener">
+      Fale pelo WhatsApp — (81) 99950-0532
+    </a>
+
+    <p style="margin-top:25px">
+      E-mail:
+      <a href="mailto:vetorbjj@gmail.com">
+        vetorbjj@gmail.com
       </a>
-      <div class="contact-details">
-        <span>Atendimento Presencial mediante Agendamento</span>
-        <span>•</span>
-        <span>Telefone / WhatsApp: (81) 99950-0532</span>
-        <span>•</span>
-        <span>E-mail: vetorbjj@gmail.com</span>
-      </div>
-    </div>
-  </section>
+      <br>
+      Atendimento presencial mediante agendamento.
+    </p>
 
-  <!-- Rodapé -->
-  <footer>
-    <div class="container">
-      <p>&copy; 2026 VETOR Consulting — Gestão e Posicionamento Digital para Academias de Lutas. Todos os direitos reservados.</p>
-    </div>
-  </footer>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+
+    <img
+      class="footer-logo"
+      src="logo-vetor.png"
+      alt="VETOR Consulting"
+      width="120"
+      height="120"
+      loading="lazy">
+
+    <p>
+      <strong>
+        Inteligência em gestão para academias de lutas.
+      </strong>
+    </p>
+
+    <p>
+      Pernambuco, Brasil | © 2026 VETOR Consulting.
+    </p>
+
+    <p>
+      Este site apresenta informações institucionais.
+      Os contatos são realizados por WhatsApp ou e-mail.
+      Esses serviços externos possuem suas próprias
+      políticas de privacidade.
+    </p>
+
+  </div>
+</footer>
+
+<a class="whatsapp-float"
+  href="https://wa.me/5581999500532"
+  target="_blank" rel="noopener"
+  aria-label="Falar com a VETOR pelo WhatsApp">
+  WhatsApp
+</a>
+
+<script>
+const menuButton = document.getElementById('menu-button');
+const menu = document.getElementById('menu');
+
+menuButton.addEventListener('click', function () {
+  const opened = menu.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(opened));
+});
+
+menu.querySelectorAll('a').forEach(function (link) {
+  link.addEventListener('click', function () {
+    menu.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  });
+});
+
+document.addEventListener('keydown', function (event) {
+  if (event.key === 'Escape') {
+    menu.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  }
+});
+</script>
 
 </body>
 </html>
